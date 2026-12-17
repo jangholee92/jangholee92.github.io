@@ -8,7 +8,7 @@ export const SITE: Site = {
 }
 
 // Last Updated Date
-export const LAST_UPDATED = "December 8, 2026"
+export const LAST_UPDATED = "December 16, 2026"
 export const CV_LAST_UPDATED = "October 10, 2026"
 
 // CV Page
@@ -37,6 +37,12 @@ export const SEARCH: Page = {
 
 // Manual Latest Updates
 export const LATEST_UPDATES = [
+  {
+    title: "Crowdsourced data for assessing behavior-mediated urban exposure to extreme heat and flooding: A review",
+    url: "/publications",
+    type: "Publication",
+    summary: "In press in Urban Climate, reviewing crowdsourced data for assessing behavior-mediated exposure to extreme heat and flooding."
+  },
   {
     title: "Persistently arid soils amplify the urban heat island of a mid-latitude megacity",
     url: "/publications",
