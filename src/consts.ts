@@ -8,7 +8,7 @@ export const SITE: Site = {
 }
 
 // Last Updated Date
-export const LAST_UPDATED = "December 16, 2026"
+export const LAST_UPDATED = "December 17, 2026"
 export const CV_LAST_UPDATED = "October 10, 2026"
 
 // CV Page
@@ -38,6 +38,12 @@ export const SEARCH: Page = {
 // Manual Latest Updates
 export const LATEST_UPDATES = [
   {
+    title: "CROCUS Micronet: A distributed urban observation system in Chicago",
+    url: "/files/2026_MuradyanEtAl_BAMS.pdf",
+    type: "Publication",
+    summary: "Published in the Bulletin of the American Meteorological Society; PDF now available."
+  },
+  {
     title: "Crowdsourced data for assessing behavior-mediated urban exposure to extreme heat and flooding: A review",
     url: "/publications",
     type: "Publication",
@@ -60,12 +66,6 @@ export const LATEST_UPDATES = [
     url: "/files/2026_LeeShamekh_MLE_AirTemp.pdf",
     type: "Publication",
     summary: "Published in Machine Learning: Earth, examining model-architecture and calibration-period sensitivity in near-surface air-temperature super-resolution."
-  },
-  {
-    title: "CROCUS Micronet: A distributed, AI-enabled urban observation system in Chicago",
-    url: "/publications",
-    type: "Publication",
-    summary: "In press in the Bulletin of the American Meteorological Society, presenting an AI-enabled distributed urban observation system in Chicago."
   },
   {
     title: "Spatiotemporal response of urban bike-sharing ridership to weather, air quality, and future climate change in major U.S. cities",
