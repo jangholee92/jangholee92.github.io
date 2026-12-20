@@ -1,5 +1,13 @@
 [
   {
+    "title": "How wind shapes air pollution inequality among Chicago neighborhoods",
+    "authors": "<span style=\"font-weight: bold; color: #FFD700;\">Lee, J.*</span>",
+    "journal": "ACS ES&T Air",
+    "year": 2026,
+    "type": "Under Review",
+    "tags": ["Air Quality", "Urban Climate", "Environmental Justice", "Socio-Equity", "Atmospheric Science"]
+  },
+  {
     "title": "Crowdsourced data for assessing behavior-mediated urban exposure to extreme heat and flooding: A review",
     "authors": "<span style=\"font-weight: bold; color: #FFD700;\">Lee, J.*</span>, Park, S. Y., Wadhwa, A., Chakraborty, T. C., Packman, A. I., Nesbitt, S. W., Sharma, A., Vincent, A. E. S., Collis, S., Muradyan, P., Negri, C., Pal, S., Cho, A., Berkelhammer, M., Miller, W., Kotamarthi, R., & Hence, D.",
     "journal": "Urban Climate",
@@ -44,7 +52,7 @@
   {
     "title": "Wholesale price responses to gigawatt-scale data center loads across U.S. electricity markets",
     "authors": "<span style=\"font-weight: bold; color: #FFD700;\">Lee, J.*</span>, & Dessler, A. E.",
-    "journal": "Energy Policy",
+    "journal": "Utilities Policy",
     "year": 2026,
     "type": "Under Review",
     "tags": ["Energy", "Climate Impact", "Risk Assessment", "Data Quality", "Physical Modeling"]

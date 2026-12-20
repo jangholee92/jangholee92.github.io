@@ -8,7 +8,7 @@ export const SITE: Site = {
 }
 
 // Last Updated Date
-export const LAST_UPDATED = "December 17, 2026"
+export const LAST_UPDATED = "December 19, 2026"
 export const CV_LAST_UPDATED = "October 10, 2026"
 
 // CV Page
