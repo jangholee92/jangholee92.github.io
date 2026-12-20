@@ -41,6 +41,7 @@ export default function PublicationList(props: Props) {
   })
 
   const totalPapers = props.published.length
+  const underReviewCount = props.underReview.length
   const leadAuthorCount = props.published.filter(p => {
     const authorsClean = p.authors.trim()
     const isFirst = authorsClean.startsWith("<span")
@@ -64,13 +65,15 @@ export default function PublicationList(props: Props) {
               <thead class="bg-black/5 dark:bg-white/5 font-semibold">
                 <tr>
                   <th class="px-4 py-1.5 text-left border-r border-black/10 dark:border-white/20">Total Papers</th>
-                  <th class="px-4 py-1.5 text-left">Lead Author</th>
+                  <th class="px-4 py-1.5 text-left border-r border-black/10 dark:border-white/20">Lead Author</th>
+                  <th class="px-4 py-1.5 text-left">Under Review</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td class="px-4 py-1.5 border-r border-black/10 dark:border-white/20 font-bold text-lg text-blue-600 dark:text-blue-400">{totalPapers}</td>
-                  <td class="px-4 py-1.5 font-bold text-lg text-blue-600 dark:text-blue-400">{leadAuthorCount}</td>
+                  <td class="px-4 py-1.5 border-r border-black/10 dark:border-white/20 font-bold text-lg text-blue-600 dark:text-blue-400">{leadAuthorCount}</td>
+                  <td class="px-4 py-1.5 font-bold text-lg text-blue-600 dark:text-blue-400">{underReviewCount}</td>
                 </tr>
               </tbody>
             </table>
