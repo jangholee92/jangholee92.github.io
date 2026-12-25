@@ -8,7 +8,7 @@ export const SITE: Site = {
 }
 
 // Last Updated Date
-export const LAST_UPDATED = "December 23, 2026"
+export const LAST_UPDATED = "December 24, 2026"
 export const CV_LAST_UPDATED = "December 22, 2026"
 
 // CV Page
@@ -38,6 +38,12 @@ export const SEARCH: Page = {
 // Manual Latest Updates
 export const LATEST_UPDATES = [
   {
+    title: "Crowdsourced data for assessing behavior-mediated urban exposure to extreme heat and flooding: a review",
+    url: "/files/2027_LeeEtAl_UrbanClimate.pdf",
+    type: "Publication",
+    summary: "Published in Urban Climate (2027); PDF now available for this review of crowdsourced data and urban heat and flood exposure."
+  },
+  {
     title: "Persistently arid urban soils amplify the temperatures in a mid-latitude megacity",
     url: "/files/2026_BerkelhammerEtAl_AGUAdvances.pdf",
     type: "Publication",
@@ -48,12 +54,6 @@ export const LATEST_UPDATES = [
     url: "/files/2026_MuradyanEtAl_BAMS.pdf",
     type: "Publication",
     summary: "Published in the Bulletin of the American Meteorological Society; PDF now available."
-  },
-  {
-    title: "Crowdsourced data for assessing behavior-mediated urban exposure to extreme heat and flooding: A review",
-    url: "/publications",
-    type: "Publication",
-    summary: "In press in Urban Climate, reviewing crowdsourced data for assessing behavior-mediated exposure to extreme heat and flooding."
   },
   {
     title: "Evaluation of conditional diffusion for cross-sensor land surface temperature downscaling across African cities",
